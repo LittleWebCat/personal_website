@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio for a computer science student and software engineering candidate."
+    />
+    <title>Your Name | Computer Science Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="logo" href="#home" aria-label="Go to home">YN</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="resume-link" href="resume.pdf">Resume</a>
+      <button class="menu-button" type="button" aria-label="Open navigation" data-menu-button>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Hi, my name is</p>
+          <h1>Your Name.</h1>
+          <h2>I build reliable software with a product mindset.</h2>
+          <p class="hero-text">
+            I am a computer science student focused on full-stack systems,
+            algorithms, and clean user experiences. I like turning ambiguous
+            problems into working software that is easy to explain in an
+            interview and useful in real life.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="mailto:your.email@example.com">Get In Touch</a>
+          </div>
+        </div>
+        <figure class="hero-media" aria-label="Software engineering workspace">
+          <img src="assets/hero-workspace.png" alt="A focused software engineering workspace" />
+        </figure>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading">
+          <span>01.</span>
+          <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am currently studying computer science and preparing for
+              software engineering internships and new-grad interviews. My
+              strongest interests are backend engineering, data structures,
+              distributed systems, and practical AI tooling.
+            </p>
+            <p>
+              I enjoy projects that have a real user, a clear technical
+              challenge, and enough depth to discuss tradeoffs: performance,
+              correctness, architecture, and maintainability.
+            </p>
+          </div>
+          <ul class="skill-list" aria-label="Technical skills">
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>SQL</li>
+            <li>Git</li>
+            <li>Linux</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading">
+          <span>02.</span>
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="timeline-date">2026</p>
+            <div>
+              <h3>Software Engineering Candidate</h3>
+              <p class="muted">Interview preparation and project development</p>
+              <p>
+                Practicing algorithms, system design fundamentals, and building
+                portfolio projects that demonstrate end-to-end implementation.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">2025</p>
+            <div>
+              <h3>Computer Science Coursework</h3>
+              <p class="muted">Data structures, algorithms, databases, operating systems</p>
+              <p>
+                Built a foundation in complexity analysis, object-oriented
+                design, relational data modeling, and concurrent programming.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <span>03.</span>
+          <h2>Selected Projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-kicker">Featured Project</div>
+            <h3>Interview Tracker</h3>
+            <p>
+              A full-stack dashboard for tracking applications, coding rounds,
+              recruiter notes, and follow-up tasks with searchable status
+              history.
+            </p>
+            <ul class="tech-stack">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/your-username/interview-tracker">GitHub</a>
+              <a href="#">Demo</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-kicker">Systems</div>
+            <h3>Mini Shell</h3>
+            <p>
+              A command-line shell implementing process creation, pipes,
+              redirects, signals, and built-in commands.
+            </p>
+            <ul class="tech-stack">
+              <li>C</li>
+              <li>Unix</li>
+              <li>Processes</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="project-kicker">Algorithms</div>
+            <h3>Route Optimizer</h3>
+            <p>
+              Compares Dijkstra, A*, and heuristic search on weighted maps with
+              visualized path cost and runtime metrics.
+            </p>
+            <ul class="tech-stack">
+              <li>Python</li>
+              <li>Graphs</li>
+              <li>Visualization</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="project-kicker">AI Tooling</div>
+            <h3>Study Assistant</h3>
+            <p>
+              A retrieval-based note assistant that indexes course notes and
+              answers questions with citations back to source material.
+            </p>
+            <ul class="tech-stack">
+              <li>TypeScript</li>
+              <li>Embeddings</li>
+              <li>SQLite</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <p class="eyebrow">04. What's Next?</p>
+        <h2>Let's build something useful.</h2>
+        <p>
+          I am looking for software engineering opportunities where I can learn
+          quickly, contribute carefully, and keep improving as a computer
+          scientist.
+        </p>
+        <a class="button primary" href="mailto:your.email@example.com">Say Hello</a>
+      </section>
+    </main>
+
+    <aside class="social-rail" aria-label="Social links">
+      <a href="https://github.com/your-username">GitHub</a>
+      <a href="https://www.linkedin.com/in/your-username">LinkedIn</a>
+      <a href="mailto:your.email@example.com">Email</a>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
