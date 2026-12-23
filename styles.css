@@ -80,6 +80,8 @@ article {
 }
 article + article { margin-top: 34px; }
 article p { margin-top: 4px; }
+.news-item { margin-top: 16px; font-size: 1rem; }
+.news-item img { display: block; width: 100%; height: auto; border-radius: 3px; }
 .preview {
   display: grid;
   height: 152px;
